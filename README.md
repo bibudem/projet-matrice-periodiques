@@ -14,12 +14,12 @@ Application web de gestion et de suivi des périodiques de la Direction des bibl
 
 ## Niveaux d'accès
 
-| Rôle | Groupe Entra ID | Droits |
-|---|---|---|
-| Gestionnaire | `bib-aut-matrice-dev-gestionnaires` | Consultation et modification |
-| Bibliothécaire | `bib-aut-matrice-dev-lecteurs` | Consultation seulement |
+| Rôle | Droits |
+|---|---|
+| Gestionnaire | Consultation et modification |
+| Bibliothécaire | Consultation seulement |
 
-Les utilisateurs authentifiés qui n'appartiennent à aucun de ces groupes sont refusés.
+Les utilisateurs authentifiés qui n'ont aucun de ces rôles sont refusés.
 
 ## Technologies
 
