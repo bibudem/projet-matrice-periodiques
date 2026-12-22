@@ -116,6 +116,13 @@ app.get('/logout', (req, res) => {
 
 
 
+// Authentification simulée (dev local uniquement) : remplace /auth/login par un choix de profil, sans Azure.
+// Jamais active en production, même si AUTH_SIMULEE est défini.
+if (process.env.AUTH_SIMULEE === 'true' && process.env.NODE_ENV !== 'production') {
+  console.warn('*** AUTH_SIMULEE active : authentification Azure contournée (dev local uniquement) ***');
+  app.use('/auth', require('./auth/devAuth'));
+}
+
 app.use('/auth', userUdemRoutes);
 
 //app.use('', userUdemRoutes);

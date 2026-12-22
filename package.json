@@ -6,7 +6,8 @@
     "start": "ng serve",
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "start:local": "node --openssl-legacy-provider node_modules/@angular/cli/bin/ng serve --proxy-config proxy.local.conf.json"
   },
   "private": true,
   "dependencies": {
